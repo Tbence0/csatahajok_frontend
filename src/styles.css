@@ -1,0 +1,26 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.section-title {
+  font-weight: 500;
+}
+
+.ship-name-card {
+  min-height: 110px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ship-name-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.details-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.navbar .nav-link.active {
+  color: #fff !important;
+}
